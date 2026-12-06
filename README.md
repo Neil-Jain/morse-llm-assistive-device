@@ -38,6 +38,34 @@ An advanced assistive communication system enabling individuals with speech disa
 | **B. Sai Sundhar Reddy** | Co-Author | Amrita School of Artificial Intelligence |
 | **Dr. Mithun Kumar Kar** | Supervisor & Corresponding Author | Amrita School of Artificial Intelligence |
 
+---
+
+## My Individual Contributions
+
+As a Lead Author & Primary Contributor of this collaborative research project, I contributed to the development, implementation, and testing of the assistive communication system.
+
+My contributions included:
+
+- **Hardware Implementation:** Worked with ESP32 hardware integration and interfacing of electronic components.
+- **Morse Code Implementation:** Contributed to implementing Morse code input processing and decoding.
+- **LLM Integration:** Worked on integrating Large Language Models into the communication pipeline for intelligent text correction and response generation.
+- **Python Development:** Contributed to Python-based application development and communication between hardware and software modules.
+- **Circuit Design:** Participated in circuit design, component connections, and hardware setup.
+- **Testing and Debugging:** Assisted in system testing, troubleshooting, and debugging hardware-software integration.
+- **Documentation and Research:** Contributed to technical documentation and research activities.
+
+### Team Collaboration
+
+This project was developed collaboratively with:
+
+- S. V. Ashok Sainaadh
+- M. Neil Kumar
+- B. Sai Sundhar Reddy
+
+**Original Team Repository:**  
+https://github.com/sai84-sr/morse-llm-assistive-device
+
+---
 **Institution:** Amrita Vishwa Vidyapeetham, Coimbatore 641112, India
 
 ---
