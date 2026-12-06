@@ -524,7 +524,7 @@ The code, hardware designs, and documentation are provided for research and educ
 
 For questions, issues, or collaborations:
 
-- **Lead Author:** S. V. Ashok Sainaadh  
+- **Lead Author:** M Neil KUmar  
 - **Supervisor:** Dr. Mithun Kumar Kar (Corresponding Author)  
 - **Institution:** Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham
 
