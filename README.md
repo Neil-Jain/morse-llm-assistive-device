@@ -33,8 +33,8 @@ An advanced assistive communication system enabling individuals with speech disa
 
 | Author | Role | Affiliation |
 |--------|------|-------------|
-| **S. V. Ashok Sainaadh** | Lead Author & Primary Contributor | Amrita School of Artificial Intelligence |
-| **M. Neil Kumar** | Co-Author | Amrita School of Artificial Intelligence |
+| **S. V. Ashok Sainaadh** | Co-Author | Amrita School of Artificial Intelligence |
+| **M. Neil Kumar** | Lead Author & Primary Contributor | Amrita School of Artificial Intelligence |
 | **B. Sai Sundhar Reddy** | Co-Author | Amrita School of Artificial Intelligence |
 | **Dr. Mithun Kumar Kar** | Supervisor & Corresponding Author | Amrita School of Artificial Intelligence |
 
